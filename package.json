@@ -1,0 +1,24 @@
+{
+  "name": "pure-reader",
+  "version": "1.0.0",
+  "description": "PureReader 本地小说阅读器：纯本地、免安装、可放 U 盘的 TXT / EPUB 阅读器，阅读进度保存在书库文件夹",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "keywords": [
+    "reader",
+    "txt",
+    "epub",
+    "portable",
+    "offline",
+    "novel-reader"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node tools/serve.mjs",
+    "check": "node --check src/js/01-core.js && node --check src/js/02-parse.js && node --check src/js/03-shelf.js && node --check src/js/04-panel.js && node --check src/js/05-app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
