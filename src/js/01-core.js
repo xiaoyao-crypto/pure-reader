@@ -70,7 +70,7 @@ var THEMES = {
   gray:  { bg:'#d9dde3', text:'#2a2f36', bar:'#d2d6dd', name:'灰调' },
   night: { bg:'#16181c', text:'#b9bec7', bar:'#1c1f24', name:'夜间' }
 };
-var FAMILIES = { sans:'默认黑体', song:'宋体 / 衷线', kai:'楷体' };
+var FAMILIES = { sans:'默认黑体', song:'宋体 / 衬线', kai:'楷体' };
 
 function loadSettings(){
   try{
